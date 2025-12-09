@@ -2,7 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: sans-serif;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 html,
 body {
@@ -248,10 +248,10 @@ button {
   font-size: 1.5rem;
   padding-bottom: 1rem;
 }
-.one li{
+.five li{
   list-style: none;
   font-weight: lighter;
 }
-.one hr{
+.five hr{
   margin-bottom: 1rem;
 }
