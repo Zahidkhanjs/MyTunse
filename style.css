@@ -180,3 +180,78 @@ button {
     padding: 1.80vw;
     color: wheat;
 }
+.four{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-evenly;
+  list-style: none;
+}
+.one{
+  color: white;
+  
+}
+.one h4{
+  font-size: 1.5rem;
+  padding-bottom: 1rem;
+}
+.one li{
+  list-style: none;
+  font-weight: lighter;
+}
+.one hr{
+  margin-bottom: 1rem;
+}
+
+
+
+.two{
+  color: white;
+  
+}
+.two h4{
+  font-size: 1.5rem;
+  padding-bottom: 1rem;
+}
+.two li{
+  list-style: none;
+  font-weight: lighter;
+}
+.two hr{
+  margin-bottom: 1rem;
+}
+
+
+
+.three{
+  color: white;
+  
+}
+.three h4{
+  font-size: 1.5rem;
+  padding-bottom: 1rem;
+}
+.three li{
+  list-style: none;
+  font-weight: lighter;
+}
+.three hr{
+  margin-bottom: 1rem;
+}
+
+
+.five{
+  color: white;
+  
+}
+.five h4{
+  font-size: 1.5rem;
+  padding-bottom: 1rem;
+}
+.one li{
+  list-style: none;
+  font-weight: lighter;
+}
+.one hr{
+  margin-bottom: 1rem;
+}
